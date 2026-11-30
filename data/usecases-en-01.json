@@ -69,12 +69,12 @@
     "index": 6,
     "slug": "analyze-data-export",
     "workflowEn": [
-      { "label": "Set the approved source", "detail": "Attach a CSV or spreadsheet or paste one exact Drive or Sheets URL; inspect columns, dates, and unmatched rows." },
-      { "label": "Build a private dashboard", "detail": "Use @Sites for charts, filters, source freshness, and calculations without publishing or sharing." },
-      { "label": "Schedule source checks", "detail": "Have a Work task check the source, update on changes, and stay quiet when nothing material changed." },
-      { "label": "Review before sharing", "detail": "Verify figures and data-quality issues, then approve recipients or any visibility change." }
+      { "label": "Check Data and sources", "detail": "Open Data in Plugins, attach a spreadsheet or choose an available source, and ask an admin to check missing access." },
+      { "label": "Build and check charts", "detail": "Name metrics, dates, and filters. Compare key figures with the source using the same dates and filters." },
+      { "label": "Review and share the Site", "detail": "Inspect copied data and choose authorized viewers. Have a teammate try Refresh now with their own account where supported." },
+      { "label": "Set a refresh schedule", "detail": "Set source checks, such as Monday mornings, and flag missing records or segments that change beyond your team's threshold." }
     ],
-    "checkEn": "Verify metrics, missing or unmatched rows, the scheduled source, and access before sharing or publishing."
+    "checkEn": "Verify metric definitions, dates, filters, and audience before publishing. Viewer permissions control live data; they do not hide data copied into the Site."
   },
   {
     "index": 7,
@@ -146,12 +146,12 @@
     "index": 13,
     "slug": "datasets-and-reports",
     "workflowEn": [
-      { "label": "Set one clear question", "detail": "Define the question, audience, and artifact that will support a decision." },
-      { "label": "Inspect and clean", "detail": "Use @Data Analytics to check columns, missing values, duplicates, candidate keys, and unmatched rows." },
-      { "label": "Analyze transparently", "detail": "Build charts and an interpretable model without overwriting source files or inventing values." },
-      { "label": "Package the result", "detail": "Lead with the answer, then include assumptions, uncertainty, and a reviewable report, notebook, or sheet." }
+      { "label": "Define the business question", "detail": "Start with a team decision. Name the metric, source, time period, and comparison periods." },
+      { "label": "Connect and verify data", "detail": "Use @Data with a spreadsheet or available source. Compare figures with the source using the same dates and filters." },
+      { "label": "Explore and draft a report", "detail": "Compare results with charts, investigate likely drivers, and summarize evidence, caveats, and follow-up questions." },
+      { "label": "Share a Page with the team", "detail": "Review the report, put it in a Page in Space, open Share, choose recipients, and check they can open linked source files." }
     ],
-    "checkEn": "Review join keys, missing data, leakage, model assumptions, and business meaning before publishing conclusions."
+    "checkEn": "Verify metric definitions, dates, filters, evidence, and caveats before using the conclusion. Confirm recipient access to both the Page and linked source files."
   },
   {
     "index": 14,
