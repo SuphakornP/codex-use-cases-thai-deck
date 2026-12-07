@@ -67,6 +67,30 @@ def extract_prompt(soup: BeautifulSoup) -> str:
     return ""
 
 
+def extract_prompt_settings(soup: BeautifulSoup) -> dict[str, str] | None:
+    settings = None
+    for heading in soup.find_all("h2", string=lambda value: value and clean(value) == "Starter prompt"):
+        section = heading.find_parent("section")
+        if section is None:
+            continue
+        for badge in section.select("[data-prompt-model]"):
+            fields = badge.find_all(recursive=False)
+            if (
+                len(fields) != 2
+                or "text-default" not in fields[0].get("class", [])
+                or "text-secondary" not in fields[1].get("class", [])
+            ):
+                raise ValueError("Unrecognized model and effort fields in Starter prompt")
+            model, effort = (clean(field.get_text(" ", strip=True)) for field in fields)
+            if not model or not effort:
+                raise ValueError("Missing model or effort in Starter prompt")
+            pair = {"model": model, "effort": effort}
+            if settings is not None and settings != pair:
+                raise ValueError("Conflicting model and effort labels in Starter prompt")
+            settings = pair
+    return settings
+
+
 def extract_code_block(node: Tag) -> str:
     code = deepcopy(node)
     for line_numbers in code.select('span.syntax-highlighter-line-numbers[aria-hidden="true"]'):
@@ -141,6 +165,11 @@ def parse_detail(card: dict[str, object]) -> dict[str, object]:
             "workflow": extract_workflow(soup, str(card["title"])),
         }
     )
+    prompt_settings = extract_prompt_settings(soup)
+    if prompt_settings is not None:
+        if not card["starterPrompt"]:
+            raise ValueError(f"{card['slug']}: model and effort have no official starter prompt")
+        card["promptSettings"] = prompt_settings
     return card
 
 

@@ -22,7 +22,7 @@
     "checkEn": "Review samples, recipients, context, and attachments; approve sending, archiving, and Trash separately."
   },
   {
-    "index": 2,
+    "index": 3,
     "slug": "use-your-computer-with-codex",
     "workflowEn": [
       { "label": "Choose the tool", "detail": "Use @Computer for desktop apps and local files, or @Chrome for a signed-in browser task." },
@@ -33,7 +33,7 @@
     "checkEn": "Watch sensitive or irreversible steps, and verify the final state in each source app before confirming."
   },
   {
-    "index": 3,
+    "index": 7,
     "slug": "automation-bug-triage",
     "workflowEn": [
       { "label": "Name the bug sources", "detail": "Scope the Sentry, Slack, Linear, GitHub, logs, and support queues to review." },
@@ -44,7 +44,7 @@
     "checkEn": "System owners should confirm severity, duplicate groups, and evidence before issues or alerts are created."
   },
   {
-    "index": 4,
+    "index": 11,
     "slug": "daily-work-brief",
     "workflowEn": [
       { "label": "Connect work context", "detail": "Name the messaging, email, calendar, document, and tracker sources; surface any access gaps." },
@@ -55,7 +55,7 @@
     "checkEn": "Verify the schedule and sources; approve new tasks, sends, edits, schedules, or commitments."
   },
   {
-    "index": 5,
+    "index": 10,
     "slug": "discover-protein-folding-architectures",
     "workflowEn": [
       { "label": "Set a hypothesis", "detail": "Define a falsifiable question, a working baseline, and a measurable benchmark." },
@@ -66,7 +66,7 @@
     "checkEn": "Have a domain expert review the method, matched comparisons, and replication before making general claims."
   },
   {
-    "index": 6,
+    "index": 2,
     "slug": "analyze-data-export",
     "workflowEn": [
       { "label": "Check Data and sources", "detail": "Open Data in Plugins, attach a spreadsheet or choose an available source, and ask an admin to check missing access." },
@@ -77,7 +77,7 @@
     "checkEn": "Verify metric definitions, dates, filters, and audience before publishing. Viewer permissions control live data; they do not hide data copied into the Site."
   },
   {
-    "index": 7,
+    "index": 12,
     "slug": "feedback-synthesis",
     "workflowEn": [
       { "label": "Set the review scope", "detail": "Name the product area, time range, and Slack, GitHub, Linear, Drive, support, or research sources." },
@@ -88,7 +88,7 @@
     "checkEn": "Protect private feedback, trace every theme to evidence, and do not treat mention counts as incidence rates."
   },
   {
-    "index": 8,
+    "index": 6,
     "slug": "clean-messy-data",
     "workflowEn": [
       { "label": "Attach the original", "detail": "Attach or reference the CSV or spreadsheet that needs cleaning." },
@@ -99,7 +99,7 @@
     "checkEn": "Compare totals, row counts, source IDs, and blank values with the original before using the cleaned file."
   },
   {
-    "index": 9,
+    "index": 13,
     "slug": "target-prioritization",
     "workflowEn": [
       { "label": "Define the candidates", "detail": "Name the disease, drug targets to compare, and evidence sets required." },
@@ -110,7 +110,7 @@
     "checkEn": "A scientist should review scoring, sources, and correlation-versus-causation before any decision."
   },
   {
-    "index": 10,
+    "index": 15,
     "slug": "scrna-seq-post-count-qc",
     "workflowEn": [
       { "label": "Identify the dataset", "detail": "Provide the matrix, barcodes, features, manifest, and experiment metadata." },
@@ -121,7 +121,7 @@
     "checkEn": "A bioinformatician should review thresholds, batch effects, and annotation confidence before biological use."
   },
   {
-    "index": 11,
+    "index": 16,
     "slug": "bulk-rna-seq-fastq-qc",
     "workflowEn": [
       { "label": "Prepare the inputs", "detail": "Provide a matched sample sheet, FASTQ files, transcriptome, genome, and GTF." },
@@ -132,7 +132,7 @@
     "checkEn": "A specialist should verify library quality, sample metadata, and reference versions before analysis."
   },
   {
-    "index": 12,
+    "index": 18,
     "slug": "cash-flow-forecast",
     "workflowEn": [
       { "label": "Gather cash inputs", "detail": "Add opening cash, receipts, payroll, payables, debt, tax, capex, and timing assumptions." },
@@ -143,7 +143,7 @@
     "checkEn": "Finance should tie balances to source data and approve assumptions before liquidity planning."
   },
   {
-    "index": 13,
+    "index": 9,
     "slug": "datasets-and-reports",
     "workflowEn": [
       { "label": "Define the business question", "detail": "Start with a team decision. Name the metric, source, time period, and comparison periods." },
@@ -154,7 +154,7 @@
     "checkEn": "Verify metric definitions, dates, filters, evidence, and caveats before using the conclusion. Confirm recipient access to both the Page and linked source files."
   },
   {
-    "index": 14,
+    "index": 19,
     "slug": "dcf-model",
     "workflowEn": [
       { "label": "Attach baseline data", "detail": "Provide historical financials, valuation assumptions, and clearly sourced modeling notes." },
@@ -165,7 +165,7 @@
     "checkEn": "A finance expert should review formulas, WACC sources, and terminal value before investment use."
   },
   {
-    "index": 15,
+    "index": 21,
     "slug": "budget-vs-actuals-review",
     "workflowEn": [
       { "label": "Attach plan and actuals", "detail": "Provide the budget, actuals export, and close notes from the same reporting period." },
@@ -176,7 +176,7 @@
     "checkEn": "Finance should review category mapping, tie-outs, and any variance explanation without evidence."
   },
   {
-    "index": 16,
+    "index": 29,
     "slug": "github-code-reviews",
     "workflowEn": [
       { "label": "Connect the repository", "detail": "Install Codex code review and authorize the intended repository or organization." },
@@ -187,7 +187,7 @@
     "checkEn": "A person must confirm every finding and test result before approving the merge."
   },
   {
-    "index": 17,
+    "index": 14,
     "slug": "find-vulnerabilities-in-your-code",
     "workflowEn": [
       { "label": "Confirm access and scope", "detail": "Open an authorized repository, confirm plugin access, and choose the full codebase or one service folder." },
@@ -198,7 +198,7 @@
     "checkEn": "Confirm the target revision, attack path, safeguards, validation, and coverage. Completion or no findings does not prove the code is secure."
   },
   {
-    "index": 18,
+    "index": 32,
     "slug": "macos-sidebar-detail-inspector",
     "workflowEn": [
       { "label": "Describe the core task", "detail": "Define the data, primary screen, and key actions users need in the app." },
@@ -209,7 +209,7 @@
     "checkEn": "Test selection, menus, shortcuts, Settings persistence, and accessibility on a real Mac."
   },
   {
-    "index": 19,
+    "index": 34,
     "slug": "frontend-designs",
     "workflowEn": [
       { "label": "Provide references", "detail": "Attach screenshots at key sizes and states, with the expected behavior." },
@@ -220,7 +220,7 @@
     "checkEn": "Visually and functionally verify responsiveness, keyboard access, contrast, and core behavior."
   },
   {
-    "index": 20,
+    "index": 33,
     "slug": "codebase-onboarding",
     "workflowEn": [
       { "label": "Narrow the scope", "detail": "Choose a feature, directory, or request flow instead of asking about the whole system." },
@@ -231,7 +231,7 @@
     "checkEn": "Confirm the explanation against code, tests, and system owners before changing side-effecting behavior."
   },
   {
-    "index": 21,
+    "index": 17,
     "slug": "getting-started-with-daybreak-blue",
     "workflowEn": [
       { "label": "Confirm workspace approval", "detail": "For Business, confirm the workspace is approved. For Enterprise, the owner checks Trusted Access and waits for Active." },
@@ -243,7 +243,7 @@
     "promptEn": "Help me prepare and verify a Daybreak Blue rollout for approved members of [ChatGPT Business or Enterprise workspace].\n\nIdentify which workspace plan we use. For ChatGPT Business, confirm that the workspace is already approved. For ChatGPT Enterprise, have the workspace owner check Trusted Access and confirm that Daybreak Blue is Active. If it is In review, wait for OpenAI's welcome email before assigning access.\n\nFor ChatGPT Business, have the owner open Admin Console → Models → Specialty Models → Daybreak Blue → Set access and select the approved members of [approved group]. Check the workspace toggle and the saved member selections. Explain that the workspace toggle pauses access for everyone and that individual selections still apply when it is turned back on.\n\nFor ChatGPT Enterprise, plan a custom role for [approved group] with both Daybreak Blue and a supported model, such as GPT-6 Sol, enabled. For a new rollout to selected members, leave Daybreak Blue off in the workspace default. If it is already on, give everyone who should retain access a granting role before turning the default off. After the owner saves and assigns the role, reopen Models → Roles and check the saved Blue and model settings. Check group membership and other role grants in Groups & roles. Allow about 10 minutes before checking member access.\n\nHave one approved member sign in to the approved workspace in the ChatGPT desktop app, open Codex, start a chat, turn Daybreak on in the model menu, and select the enabled model. Try a small task, such as suggesting two tests for a patch that rejects expired session tokens, and check that the chat returns a reply without a model access error.\n\nIf the toggle or model is missing, refresh the app and check the workspace. For Business, check the workspace toggle and the member's selection under Set access. For Enterprise, check role assignments and the saved Daybreak Blue and model settings. Report what is confirmed, what is missing, and the next step. If the team also uses API keys, identify the separate approved-organization and per-project setup required."
   },
   {
-    "index": 22,
+    "index": 26,
     "slug": "automate-security-reviews-in-github-cloud",
     "workflowEn": [
       { "label": "Check access", "detail": "Select a connected Codex Cloud repository. Confirm Security Review access and GitHub push or admin permission." },
@@ -255,7 +255,7 @@
     "promptEn": "Help me plan Codex Security Review for [owner/repository] in GitHub Cloud. Confirm that the workspace has Security Review access, the repository is connected to Codex Cloud, and the maintainer has push or admin permission. If a check is unavailable, identify what is missing.\n\nIf starting in Daybreak, propose the Set up PR reviews route on the welcome screen, connecting the GitHub organization if needed, selecting repositories, and choosing Enable PR reviews to check new PRs as they open. Do not change settings until I approve.\n\nRecommend which PRs to review and when reviews should run. Explain the separate minimum reporting severities for automatic and manual reviews. Start from the High and Medium defaults respectively. Propose an override for [sensitive path] if justified, and explain who can see findings posted to a PR.\n\nReturn the proposed settings and a verification plan for one representative PR. Include when to use `@codex security review` and where to inspect the full report in Codex. Ask for my approval before changing shared settings or posting a comment."
   },
   {
-    "index": 23,
+    "index": 27,
     "slug": "manage-supply-chain-risk-in-cicd",
     "workflowEn": [
       { "label": "Collect alerts", "detail": "Select an authorized repository and confirm read access to its code and Dependabot alerts." },
@@ -290,7 +290,7 @@
     "checkEn": "Have the system owner confirm assumptions, exclusions, and reporting criteria before the team uses this guidance in a review."
   },
   {
-    "index": 26,
+    "index": 23,
     "slug": "fix-a-finding-from-your-security-scan",
     "workflowEn": [
       { "label": "Review the finding", "detail": "Read the affected code, impact, and evidence. Define what the fix must prevent and what legitimate behavior must remain." },
@@ -302,7 +302,7 @@
     "checkEn": "A security reviewer must confirm the final diff, regression evidence, and remaining gaps. An applied patch alone does not prove the finding is fixed."
   },
   {
-    "index": 27,
+    "index": 28,
     "slug": "make-a-custom-flyer",
     "workflowEn": [
       { "label": "Prepare text and references", "detail": "Name the purpose, exact wording, and print or online use; attach a logo or reference image." },
@@ -313,7 +313,7 @@
     "checkEn": "Check spelling, dates, times, locations, and every detail; confirm text is readable at the intended print or sharing size."
   },
   {
-    "index": 28,
+    "index": 40,
     "slug": "slack-coding-tasks",
     "workflowEn": [
       { "label": "Prepare Cloud", "detail": "Have an admin enable ChatGPT in Slack and Cloud delegation. Use a shared environment with a published version." },
@@ -324,7 +324,7 @@
     "checkEn": "Use a shared environment, not a personal one; confirm execution-account access to the environment, repo, and services. Check the diff and tests before merging; Slack replies do not grant task access."
   },
   {
-    "index": 29,
+    "index": 41,
     "slug": "new-hire-onboarding",
     "workflowEn": [
       { "label": "Set data boundaries", "detail": "Define allowed sources, start dates, usable fields, and sensitive data to exclude." },
@@ -335,7 +335,7 @@
     "checkEn": "Verify access rights, announcement status, and every personal-data field before taking action."
   },
   {
-    "index": 30,
+    "index": 43,
     "slug": "deep-security-scan",
     "workflowEn": [
       { "label": "Confirm scope and access", "detail": "Name the authorized repository or folder and do not expand beyond it." },
@@ -346,7 +346,7 @@
     "checkEn": "A security expert must confirm reachability, severity, and impact before disclosure or remediation."
   },
   {
-    "index": 31,
+    "index": 45,
     "slug": "zoom-meeting-follow-ups",
     "workflowEn": [
       { "label": "Select the meeting", "detail": "Name the customer, date, or meeting and retrieve its transcript and AI Companion summary." },
@@ -357,7 +357,7 @@
     "checkEn": "Verify commitments, owners, dates, customer data, and internal details before publishing anywhere."
   },
   {
-    "index": 32,
+    "index": 36,
     "slug": "learn-a-new-concept",
     "workflowEn": [
       { "label": "Set a learning goal", "detail": "Name the concept, source material, and specific questions instead of asking for a broad summary." },
@@ -368,7 +368,7 @@
     "checkEn": "Ensure the report separates source claims from interpretation and cites the relevant pages, figures, or tables."
   },
   {
-    "index": 33,
+    "index": 47,
     "slug": "idea-to-proof-of-concept",
     "workflowEn": [
       { "label": "Define the problem", "detail": "Name the target user, core problem, and one workflow the prototype must prove." },
@@ -379,7 +379,7 @@
     "checkEn": "Ask target users to try the core flow and separate what the prototype proves from remaining assumptions."
   },
   {
-    "index": 34,
+    "index": 52,
     "slug": "deploy-app-or-website",
     "workflowEn": [
       { "label": "Clarify the inputs", "detail": "Provide the repo, screenshot, design brief, data source, and anything that must not change." },
@@ -390,7 +390,7 @@
     "checkEn": "Review the preview, environment variables, and secrets, then seek separate approval for production deployment."
   },
   {
-    "index": 35,
+    "index": 55,
     "slug": "remediate-vulnerability-backlog",
     "workflowEn": [
       { "label": "Choose one finding", "detail": "Use an authorized report or ticket with clear scope and impact." },
@@ -401,7 +401,7 @@
     "checkEn": "Work only on authorized systems, and have a security expert review the patch and evidence before release."
   },
   {
-    "index": 36,
+    "index": 51,
     "slug": "scan-code-changes-for-security",
     "workflowEn": [
       { "label": "Define the change set", "detail": "Choose the authorized PR, commit, branch diff, or working tree to review." },
@@ -412,7 +412,7 @@
     "checkEn": "A person must confirm real reachability and impact before prioritizing or fixing each finding."
   },
   {
-    "index": 37,
+    "index": 56,
     "slug": "dependency-incident-audits",
     "workflowEn": [
       { "label": "Verify the advisory", "detail": "Separate official-source facts from unconfirmed reports or commentary." },
@@ -423,7 +423,7 @@
     "checkEn": "Do not run a possibly compromised package or script; seek approval before updates or credential cleanup."
   },
   {
-    "index": 38,
+    "index": 61,
     "slug": "qa-your-app-with-computer-use",
     "workflowEn": [
       { "label": "Prepare the environment", "detail": "Choose local, staging, or production-like, with the needed account, test data, and flags." },

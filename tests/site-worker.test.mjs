@@ -47,6 +47,8 @@ test("generated deck data contains 121 complete bilingual use cases", async () =
   const items = context.window.USE_CASES;
 
   assert.equal(items.length, 121);
+  const inventory = JSON.parse(await readFile(new URL("../data/source-usecases.json", import.meta.url), "utf8"));
+  assert.deepEqual(Array.from(items, (item) => item.slug), inventory.useCases.map((item) => item.slug));
   assert.deepEqual(
     Array.from(items, (item) => item.index),
     Array.from({ length: 121 }, (_, index) => index),
@@ -113,8 +115,8 @@ test("generated deck data contains 121 complete bilingual use cases", async () =
     assert.ok(["official", "editorial"].includes(item.promptSource), `${item.slug}: prompt source must be identified`);
   }
   assert.deepEqual(
-    Array.from(items.filter((item) => item.promptSource === "editorial"), (item) => item.slug),
-    [
+    new Set(items.filter((item) => item.promptSource === "editorial").map((item) => item.slug)),
+    new Set([
       "getting-started-with-daybreak-blue",
       "automate-security-reviews-in-github-cloud",
       "manage-supply-chain-risk-in-cicd",
@@ -124,7 +126,7 @@ test("generated deck data contains 121 complete bilingual use cases", async () =
       "create-custom-review-workflows-with-github-actions",
       "run-security-reviews-from-the-cli",
       "automate-security-scans-in-ci",
-    ],
+    ]),
   );
 });
 
