@@ -4,6 +4,8 @@ from bs4 import BeautifulSoup
 
 from scripts.scrape_official_use_cases import (
     extract_image_urls,
+    extract_prompt,
+    extract_prompt_settings,
     extract_workflow,
     find_catalog_url,
     parse_cards,
@@ -77,6 +79,36 @@ class InventoryExtractionTests(unittest.TestCase):
         self.assertEqual(row["slug"], "example")
         self.assertEqual(row["tags"], ["Data", "Integrations"])
         self.assertEqual(row["imageUrl"], "https://learn.chatgpt.com/codex/use-cases/example.webp")
+
+
+class StarterPromptSettingsTests(unittest.TestCase):
+    def badge(self, model="GPT-6.2 Astra", effort="Extra high"):
+        return (
+            f'<span data-prompt-model><span class="text-default">{model}</span>'
+            f'<span class="text-secondary">{effort}</span></span>'
+        )
+
+    def page(self, badges):
+        return BeautifulSoup(
+            '<section><h2>Starter prompt</h2><div class="prompt-scroll__content">Do the task.</div>'
+            f'{badges}</section><section><h2>Next</h2>{self.badge("Other", "Low")}</section>',
+            "html.parser",
+        )
+
+    def test_reads_matching_screen_and_export_badges_outside_prompt_text(self):
+        page = self.page(self.badge() * 2)
+        self.assertEqual(extract_prompt_settings(page), {"model": "GPT-6.2 Astra", "effort": "Extra high"})
+        self.assertEqual(extract_prompt(page), "Do the task.")
+        self.assertIsNone(extract_prompt_settings(self.page("")))
+
+    def test_rejects_conflicting_or_incomplete_settings(self):
+        for badges in (
+            self.badge() + self.badge("Luna", "Medium"),
+            self.badge(effort=" "),
+            '<span data-prompt-model><span class="text-default">Luna</span></span>',
+        ):
+            with self.subTest(badges=badges), self.assertRaisesRegex(ValueError, "Starter prompt"):
+                extract_prompt_settings(self.page(badges))
 
 
 class WorkflowCodeExtractionTests(unittest.TestCase):

@@ -136,6 +136,16 @@ def main() -> None:
         validate_en_translation(translation_en, source)
         category = CATEGORIES[translation_th["categoryTh"]]
         official_prompt = source.get("starterPrompt")
+        if "promptSettings" in source:
+            settings = source["promptSettings"]
+            if (
+                not isinstance(settings, dict)
+                or set(settings) != {"model", "effort"}
+                or not all(isinstance(value, str) and value.strip() for value in settings.values())
+                or not isinstance(official_prompt, str)
+                or not official_prompt.strip()
+            ):
+                raise ValueError(f"Index {source['index']}: invalid official promptSettings")
         prompt_en = (
             official_prompt
             if isinstance(official_prompt, str) and official_prompt.strip()
@@ -156,6 +166,7 @@ def main() -> None:
                 "workflowEn": translation_en["workflowEn"],
                 "promptTh": translation_th["promptTh"],
                 "promptEn": prompt_en,
+                **({"promptSettings": source["promptSettings"]} if "promptSettings" in source else {}),
                 "promptSource": "official" if isinstance(official_prompt, str) and official_prompt.strip() else "editorial",
                 "checkTh": translation_th["checkTh"],
                 "checkEn": translation_en["checkEn"],

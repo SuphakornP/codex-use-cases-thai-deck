@@ -50,6 +50,7 @@
       promptTitle: "ตัวอย่าง prompt สำหรับเริ่มต้น",
       promptClose: "ปิดตัวอย่าง prompt",
       promptHelp: "ปรับชื่อไฟล์ ช่วงเวลา และผลลัพธ์ให้ตรงกับงานของคุณ",
+      promptSettings: ({ model, effort }) => `ตัวอย่างต้นฉบับใช้ ${model} ระดับการคิด ${effort}`,
       promptEditorialHelp: "ตัวอย่างนี้เรียบเรียงจาก workflow ทางการ เนื่องจากหน้าต้นฉบับไม่มี Starter prompt ปรับรายละเอียดให้ตรงกับงานของคุณ",
       copyPrompt: "คัดลอก Prompt",
       copied: "คัดลอกแล้ว",
@@ -69,7 +70,7 @@
       difficulty: { Easy: "เริ่มง่าย", Intermediate: "ปานกลาง", Advanced: "ขั้นสูง" },
       time: { "5m": "5 นาที", "30m": "30 นาที", "1h": "1 ชั่วโมง", "Long-running": "งานต่อเนื่อง" },
       dataErrorTitle: "ยังไม่พบข้อมูล use case",
-      dataErrorBody: "รันคำสั่ง build data จากโฟลเดอร์นี้ แล้วเปิดหน้าใหม่อีกครั้ง",
+      dataErrorBody: "ก่อนโหลดหน้านี้ใหม่ ให้สร้างข้อมูลสไลด์จากโฟลเดอร์โปรเจกต์ด้วยคำสั่ง",
       useCaseLabel: "Use case",
       imageAlt: "ภาพประกอบจากหน้า use case ของ OpenAI",
     },
@@ -106,6 +107,7 @@
       promptTitle: "Start with this prompt",
       promptClose: "Close prompt example",
       promptHelp: "Replace file names, time ranges, and deliverables with details from your work.",
+      promptSettings: ({ model, effort }) => `The source uses ${model} with ${effort} reasoning effort.`,
       promptEditorialHelp: "This example is adapted from the official workflow because the source page has no starter prompt. Adjust the details for your work.",
       copyPrompt: "Copy prompt",
       copied: "Copied",
@@ -140,10 +142,10 @@
         title: "Codex",
         accent: "ฉบับคนทำงาน",
         subhead:
-          "จาก “อยากให้งานเสร็จ” สู่ workflow ที่มอบหมาย ตรวจสอบ และนำไปใช้ได้จริง — โดยไม่ต้องเป็นคนเขียนโค้ด",
+          "มอบหมายงานให้ Codex ตรวจผลงาน แล้วนำ workflow เดิมกลับมาใช้ซ้ำได้ แม้ไม่มีพื้นฐานเขียนโค้ด",
         authorLabel: "ผู้จัดทำ",
         author: "Suphakorn P.",
-        footer: "สรุปจากเอกสารทางการ ณ 30 พ.ย. 2026 · เอกสารเพื่อการเรียนรู้ ไม่ใช่สื่อทางการของ OpenAI",
+        footer: "สรุปจากเอกสารทางการ ณ 7 ธ.ค. 2026 · เอกสารเพื่อการเรียนรู้ ไม่ใช่สื่อทางการของ OpenAI",
       },
       framing: {
         aria: "หลักการทำงานร่วมกับ Codex",
@@ -191,7 +193,7 @@
         authorLabel: "Created by",
         author: "Suphakorn P.",
         footer:
-          "Summarized from official documentation as of November 30, 2026 · For learning; not official OpenAI material",
+          "Summarized from official documentation as of December 7, 2026 · For learning; not official OpenAI material",
       },
       framing: {
         aria: "Principles for working with Codex",
@@ -761,8 +763,10 @@
   }
 
   function updatePromptContent(item) {
+    const currentCopy = copy();
     elements.promptCopy.textContent = localizedField(item, "prompt");
-    elements.promptHelp.textContent = item.promptSource === "editorial" ? copy().promptEditorialHelp : copy().promptHelp;
+    const help = item.promptSource === "editorial" ? currentCopy.promptEditorialHelp : currentCopy.promptHelp;
+    elements.promptHelp.textContent = item.promptSettings ? `${help} ${currentCopy.promptSettings(item.promptSettings)}` : help;
   }
 
   function openPrompt(index) {
