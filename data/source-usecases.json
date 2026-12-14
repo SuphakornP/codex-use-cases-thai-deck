@@ -1,6 +1,6 @@
 {
   "source": "https://learn.chatgpt.com/use-cases",
-  "retrievedAt": "2026-12-07T04:19:10Z",
+  "retrievedAt": "2026-12-14T02:23:22Z",
   "count": 121,
   "useCases": [
     {
@@ -45,7 +45,7 @@
       ],
       "image": "assets/use-cases/generate-slide-decks.webp",
       "promptSettings": {
-        "model": "GPT-6.2 Astra",
+        "model": "GPT-6.3 Astra",
         "effort": "Medium"
       }
     },
@@ -508,7 +508,7 @@
       ],
       "image": "assets/use-cases/draft-prds-from-sources.webp",
       "promptSettings": {
-        "model": "GPT-6.2 Astra",
+        "model": "GPT-6.3 Astra",
         "effort": "Extra high"
       }
     },
@@ -611,7 +611,7 @@
       ],
       "image": "assets/use-cases/discover-protein-folding-architectures.webp",
       "promptSettings": {
-        "model": "GPT-6.2 Astra",
+        "model": "GPT-6.3 Astra",
         "effort": "High"
       }
     },
@@ -766,7 +766,7 @@
       ],
       "image": "assets/use-cases/target-prioritization.webp",
       "promptSettings": {
-        "model": "GPT-6.2 Astra",
+        "model": "GPT-6.3 Astra",
         "effort": "High"
       }
     },
@@ -878,7 +878,7 @@
       ],
       "image": "assets/use-cases/scrna-seq-post-count-qc.webp",
       "promptSettings": {
-        "model": "GPT-6.2 Astra",
+        "model": "GPT-6.3 Astra",
         "effort": "High"
       }
     },
@@ -1857,7 +1857,7 @@
       ],
       "image": "assets/use-cases/cfo-board-reporting-pack.webp",
       "promptSettings": {
-        "model": "GPT-6.2 Astra",
+        "model": "GPT-6.3 Astra",
         "effort": "Medium"
       }
     },
@@ -2085,7 +2085,7 @@
       ],
       "image": "assets/use-cases/scenario-tradeoff-model.webp",
       "promptSettings": {
-        "model": "GPT-6.2 Astra",
+        "model": "GPT-6.3 Astra",
         "effort": "Medium"
       }
     },
@@ -2385,7 +2385,7 @@
       ],
       "image": "assets/use-cases/zoom-meeting-follow-ups.webp",
       "promptSettings": {
-        "model": "GPT-6.2 Astra",
+        "model": "GPT-6.3 Astra",
         "effort": "Low"
       }
     },
@@ -3008,11 +3008,11 @@
         {
           "title": "Introduction",
           "paragraphs": [
-            "As we release new models and API features, we recommend upgrading your integration to benefit from the latest improvements. Changing from one model to another is often not as simple as just updating the model name.",
+            "As we release new models and API features, we recommend upgrading your integration to benefit from the latest improvements. Switching models can require changes beyond updating the model name.",
             "There might be changes to the API–for example, for the GPT-5.4 model, we added a new phase parameter to the assistant message that is important to include in your integration–but most importantly, model behavior can be different and require changes to your existing prompts.",
             "When migrating to a new model, you should make sure to not only make the necessary code changes, but also evaluate the impact on your workflows.",
-            "The Model guidance page combines API feature, model behavior, migration, and prompting guidance for each model generation.",
-            "The OpenAI Docs skill also includes specific guidance as a concrete migration reference. For the current upgrade target, use the Model guidance page.",
+            "Start with Using GPT-6.3 to compare GPT-6.3 Astra with GPT-6.2 Astra and decide which prompts to adjust.",
+            "The OpenAI Docs skill also includes specific guidance as a concrete migration reference.",
             "Codex now automatically comes with the OpenAI Docs skill, so make sure to mention it in your prompt to access all the latest documentation and guidance when building with the OpenAI API.",
             "Codex can automatically update your prompts based on the latest prompt guidance, but you should have a way to automate verifying your integration is working as expected.",
             "Make sure to build an evals pipeline that you can run every time you make changes to your integration, to verify there is no regression in behavior.",
@@ -3809,7 +3809,7 @@
       ],
       "image": "assets/use-cases/synthesize-research-evidence.webp",
       "promptSettings": {
-        "model": "GPT-6.2 Astra",
+        "model": "GPT-6.3 Astra",
         "effort": "High"
       }
     },
@@ -5022,7 +5022,7 @@
       ],
       "image": "assets/use-cases/revise-lesson-package.webp",
       "promptSettings": {
-        "model": "GPT-6.2 Astra",
+        "model": "GPT-6.3 Astra",
         "effort": "Medium"
       }
     },
@@ -6223,7 +6223,7 @@
       ],
       "image": "assets/use-cases/code-migrations.webp",
       "promptSettings": {
-        "model": "GPT-6.2 Astra",
+        "model": "GPT-6.3 Astra",
         "effort": "Medium"
       }
     },

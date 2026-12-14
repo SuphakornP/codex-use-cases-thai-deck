@@ -4,7 +4,7 @@
     "slug": "api-integration-migrations",
     "workflowEn": [
       { "label": "Inventory the current setup", "detail": "Map the models, endpoints, prompts, tools, and response shapes used in the repo." },
-      { "label": "Read current guidance", "detail": "Use $openai-docs for target-model guidance, API features, and prompting practices." },
+      { "label": "Read current guidance", "detail": "Use $openai-docs and the GPT-6.3 guide to compare GPT-6.3 Astra with GPT-6.2 Astra and identify prompts to adjust." },
       { "label": "Migrate in scope", "detail": "Change only what is required and flag behavior or schema choices for human review." },
       { "label": "Measure before release", "detail": "Compare tests and evals with baseline quality, latency, and cost." }
     ],
