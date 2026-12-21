@@ -145,7 +145,7 @@
           "มอบหมายงานให้ Codex ตรวจผลงาน แล้วนำ workflow เดิมกลับมาใช้ซ้ำได้ แม้ไม่มีพื้นฐานเขียนโค้ด",
         authorLabel: "ผู้จัดทำ",
         author: "Suphakorn P.",
-        footer: "สรุปจากเอกสารทางการ ณ 14 ธ.ค. 2026 · เอกสารเพื่อการเรียนรู้ ไม่ใช่สื่อทางการของ OpenAI",
+        footer: "สรุปจากเอกสารทางการ ณ 21 ธ.ค. 2026 · เอกสารเพื่อการเรียนรู้ ไม่ใช่สื่อทางการของ OpenAI",
       },
       framing: {
         aria: "หลักการทำงานร่วมกับ Codex",
@@ -193,7 +193,7 @@
         authorLabel: "Created by",
         author: "Suphakorn P.",
         footer:
-          "Summarized from official documentation as of December 14, 2026 · For learning; not official OpenAI material",
+          "Summarized from official documentation as of December 21, 2026 · For learning; not official OpenAI material",
       },
       framing: {
         aria: "Principles for working with Codex",

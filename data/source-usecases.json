@@ -1,6 +1,6 @@
 {
   "source": "https://learn.chatgpt.com/use-cases",
-  "retrievedAt": "2026-12-14T02:23:22Z",
+  "retrievedAt": "2026-12-21T03:29:23Z",
   "count": 121,
   "useCases": [
     {
@@ -38,7 +38,7 @@
             "Review the final slides, not only the outline. Check that the story fits the audience, the claims and numbers match the source material, and the slides are readable. Duplicate important decks before making large changes so you can revert if needed.",
             "Use follow-on prompts to match a reference, adapt the story, bring in new information, or save a format you expect to use again.",
             "Template Creator saves a personal template backed by the original presentation, so you can reuse the same format in a future task. Template matching and advanced chart, shape, formatting, or slide-management edits can still need manual refinement. Confirm the final layout and claims before sharing.",
-            "See Create and edit files with ChatGPT Work for the current Google Workspace workflow and supported file types, or use ChatGPT for PowerPoint to work directly in an open PowerPoint presentation."
+            "See Create and edit files with ChatGPT for the current Google Workspace workflow and supported file types, or use ChatGPT for PowerPoint to work directly in an open PowerPoint presentation."
           ],
           "items": []
         }
@@ -61,19 +61,19 @@
       "url": "https://learn.chatgpt.com/use-cases/manage-your-inbox",
       "canonicalUrl": "https://learn.chatgpt.com/use-cases/manage-your-inbox",
       "imageUrl": "https://learn.chatgpt.com/codex/use-cases/manage-your-inbox.webp",
-      "summary": "Clear an overloaded inbox and see which messages need a reply, a decision, or your attention. ChatGPT Work can suggest a cleanup, draft replies in your voice, and check for new email on a schedule.",
+      "summary": "Clear an overloaded inbox and see which messages need a reply, a decision, or your attention. ChatGPT can suggest a cleanup, draft replies in your voice, and check for new email on a schedule.",
       "difficulty": "Easy",
       "time": "10m",
       "bestFor": [
         "Clear an overloaded email inbox without losing useful records.",
         "Surface important mail and reply drafts on a schedule."
       ],
-      "starterPrompt": "Review my connected email from the last 90 days, including sent mail. If I have multiple accounts, review each separately. If none are connected, explain how to connect Gmail or Outlook Email from the Plugins tab in ChatGPT Work.\n\nInfer whether the inbox is work or personal and identify the people, projects, and recurring messages that matter. Use recent, human-written sent emails to understand how I write. Ignore forwarded or generated messages that aren't representative of my voice, and check other connected tools when they might provide useful context for a reply.\n\nGive me a concise, personalized update with natural headings:\n\n- Open with one or two sentences about what you learned from my inbox, including the total and unread counts.\n- List up to five emails that need attention. Keep each to one short, action-oriented bullet with relevant timing and a link. Avoid speculation, especially for security alerts.\n- In two or three sentences, explain what routine email you'd label and archive, what stays visible, and any subscriptions worth reviewing. Format proposed `labels` inline and clarify that archived email remains searchable.\n- Draft one useful reply in my voice, briefly explaining who it's for, what they need, and any relevant context you found.\n- Explain what you'll do going forward and that I can redirect you by replying here.\n- End with three simple, numbered yes/no questions: apply the cleanup, save the reply as a draft, or keep the proposed schedule and priorities. Show how to respond with a one-line example, such as “1 yes, 2 yes, 3 no,” and invite me to include any changes.\n\nSchedule checks at 8 AM and 4 PM on weekdays for work email, or 8 AM daily for personal email. Explain this in first person: “Going forward, I'll check…” Describe how you'll surface new or changed mail that needs attention, use other connected sources like messaging, documents, or calendar when relevant, and draft replies in my voice. Tell me I can redirect you by replying here. Keep each update concise, number any questions at the bottom, and briefly say so if nothing needs attention.\n\nDon't send, archive, or move anything to Trash without approval. Apply only approved cleanup actions and always ask separately before using Trash.",
+      "starterPrompt": "Review my connected email from the last 90 days, including sent mail. If I have multiple accounts, review each separately. If none are connected, explain how to connect Gmail or Outlook Email from the Plugins tab in ChatGPT.\n\nInfer whether the inbox is work or personal and identify the people, projects, and recurring messages that matter. Use recent, human-written sent emails to understand how I write. Ignore forwarded or generated messages that aren't representative of my voice, and check other connected tools when they might provide useful context for a reply.\n\nGive me a concise, personalized update with natural headings:\n\n- Open with one or two sentences about what you learned from my inbox, including the total and unread counts.\n- List up to five emails that need attention. Keep each to one short, action-oriented bullet with relevant timing and a link. Avoid speculation, especially for security alerts.\n- In two or three sentences, explain what routine email you'd label and archive, what stays visible, and any subscriptions worth reviewing. Format proposed `labels` inline and clarify that archived email remains searchable.\n- Draft one useful reply in my voice, briefly explaining who it's for, what they need, and any relevant context you found.\n- Explain what you'll do going forward and that I can redirect you by replying here.\n- End with three simple, numbered yes/no questions: apply the cleanup, save the reply as a draft, or keep the proposed schedule and priorities. Show how to respond with a one-line example, such as “1 yes, 2 yes, 3 no,” and invite me to include any changes.\n\nSchedule checks at 8 AM and 4 PM on weekdays for work email, or 8 AM daily for personal email. Explain this in first person: “Going forward, I'll check…” Describe how you'll surface new or changed mail that needs attention, use other connected sources like messaging, documents, or calendar when relevant, and draft replies in my voice. Tell me I can redirect you by replying here. Keep each update concise, number any questions at the bottom, and briefly say so if nothing needs attention.\n\nDon't send, archive, or move anything to Trash without approval. Apply only approved cleanup actions and always ask separately before using Trash.",
       "workflow": [
         {
           "title": "Before you start",
           "paragraphs": [
-            "You can run this in ChatGPT Work in the browser or desktop app. Before you start:",
+            "Open ChatGPT on the web or in the desktop app. Before you start:",
             "ChatGPT reviews recent mail, identifies messages that need attention, proposes a cleanup, and prepares replies without sending them. Once you approve the cleanup, it can apply those changes to the older backlog. Here is what that conversation can look like:",
             "I reviewed your connected work inbox, centered on product launches, documentation, and production work. It has 116 messages, 96 unread ; most unread mail is project activity, calendar updates, shared-file notifications, and newsletters.",
             "I’d label and archive routine project, calendar, and document notifications under Project activity , Calendar , and Docs ; archived mail remains searchable. Direct requests, active reviews, failed builds, security alerts, and anything unresolved would stay visible. Newsletters and other recurring subscriptions are worth reviewing separately.",
@@ -189,7 +189,7 @@
           "title": "Introduction",
           "paragraphs": [
             "Use Computer Use when a task moves across desktop apps, windows, or local files. ChatGPT can click, type, and navigate the apps you allow, then return the result for review. For a website or signed-in browser session, start a separate browser task with @Chrome .",
-            "Computer Use requires the ChatGPT desktop app. In supported regions, Computer Use is available on macOS and Windows in ChatGPT Work and Codex. Cloud Work tasks on web or mobile cannot directly access your local apps, files, or signed-in desktop browser sessions. You can start or steer a desktop task from Remote on mobile when you connect a Mac or Windows host.",
+            "Computer Use requires the ChatGPT desktop app. On a supported Mac or Windows PC, open a new chat and give ChatGPT access to the apps or folder it needs. If your workspace runs tasks in the cloud, ask your admin to check local computer access . Keep the computer online and the desktop app open. You can also use Computer Use in Codex or steer a connected desktop task from Remote on mobile .",
             "Good examples include moving notes into a system of record, checking context across a few apps before drafting a reply, or copying approved details between tools that don’t have a dedicated plugin.",
             "Here is what a safe desktop handoff can look like when Messages and Notes contain your cabin-weekend plans:",
             "Desktop task: Gather cabin-weekend ideas from Messages and a shortlist in Notes, create a local note, and draft a reply.",
@@ -221,7 +221,7 @@
             "On Windows, keep the target app visible while Computer Use runs.",
             "Chrome extension : Use @Chrome for browser tasks, including listing searches, websites, and your existing signed-in Chrome profile, tabs, or extensions.",
             "Built-in browser : Use it when you want a separate browser session for localhost or public sites. It has its own browser state and can wait while you sign in.",
-            "Cloud browser in ChatGPT Work on web or mobile: Use it for supported public, signed-out sites. It cannot access local files, open tabs, extensions, or saved passwords, sign in to sites, or complete payments."
+            "Cloud browser on web or mobile runs in a separate session without your local files, tabs, or saved passwords. Where available, Plus and Pro users can sign in to websites. Website sign-in is unavailable in Enterprise and Edu workspaces. ChatGPT asks for confirmation before completing a payment."
           ]
         }
       ],
@@ -239,7 +239,7 @@
       "url": "https://learn.chatgpt.com/use-cases/project-teammate",
       "canonicalUrl": "https://learn.chatgpt.com/use-cases/project-teammate",
       "imageUrl": "https://learn.chatgpt.com/codex/use-cases/project-teammate.webp",
-      "summary": "Give ChatGPT Work a dedicated task for one project or workstream. It can review relevant messages, documents, decisions, and deadlines; track meaningful changes on a schedule; prepare the next step; and wait for approval before taking action.",
+      "summary": "Give ChatGPT a dedicated task for one project or workstream. It can review relevant messages, documents, decisions, and deadlines; track meaningful changes on a schedule; prepare the next step; and wait for approval before taking action.",
       "difficulty": "Easy",
       "time": "Long-running",
       "bestFor": [
@@ -251,7 +251,7 @@
         {
           "title": "What to expect",
           "paragraphs": [
-            "Give ChatGPT Work one project to focus on. A dedicated teammate can check the messages, documents, meetings, decisions, and open questions that affect that project, then help you decide what to do next. Add a scheduled check when you want it to keep watching the project.",
+            "Start a chat in ChatGPT for one project. A dedicated teammate can check the messages, documents, meetings, decisions, and open questions that affect that project, then help you decide what to do next. Add a scheduled check when you want it to keep watching the project.",
             "Unlike a work chief of staff , which watches across your priorities, a project teammate stays focused on a specific launch, customer account, initiative, or event.",
             "Choose the surface that fits your project:",
             "Here’s what a project check and follow-up can look like:",
@@ -296,7 +296,7 @@
       "url": "https://learn.chatgpt.com/use-cases/build-and-deploy-internal-apps",
       "canonicalUrl": "https://learn.chatgpt.com/use-cases/build-and-deploy-internal-apps",
       "imageUrl": "https://learn.chatgpt.com/codex/use-cases/build-and-deploy-internal-apps.webp",
-      "summary": "Use Sites in ChatGPT Work to build and test a focused internal app, add storage when the workflow needs it, and share the reviewed version with the right audience.",
+      "summary": "Use Sites in ChatGPT to build and test a focused internal app, add storage when the workflow needs it, and share the reviewed version with the right audience.",
       "difficulty": "Intermediate",
       "time": "30m",
       "bestFor": [
@@ -317,7 +317,7 @@
             "The launch-request tracker opens with five sample requests , including one blocked request, two in review, and one overdue item. The team can scan by launch and status, filter blocked work, add a request, and update its status. The main flow and saved state were checked at desktop and mobile widths.",
             "After a follow-up, the tracker includes an owner filter and highlights overdue work; blocked requests stay at the top and a request can’t be marked ready without an owner . The preview remains private; no Site was published and access did not change.",
             "Tell ChatGPT who the app is for, what people should do, which source material it should inspect, and what should persist between sessions. Be explicit about the intended sharing scope and ask ChatGPT to test the main flow before it deploys.",
-            "Use plugins to fetch or refresh data from connected internal sources. Start a Sites task that uses connected apps or cloud files in Work on the web, or in Work or Codex on desktop. Use the desktop app for a local file, the built-in browser for a signed-in site, or the Codex Chrome extension for an existing Chrome session.",
+            "Use plugins to fetch or refresh data from connected internal sources. Start a Sites task that uses connected apps or cloud files in ChatGPT on the web or in the desktop app. You can also start it in Codex on desktop. Use the desktop app for a local file, the built-in browser for a signed-in site, or the Codex Chrome extension for an existing Chrome session.",
             "If you need live data fetching, you can connect to a third-party tool using an API key configured in the Site’s settings. Keep secret values out of prompts and files. If you want to use plugin connections, you can schedule work from the current task to fetch data with plugins on a set schedule, update the app, and save a version for review. Deploy the reviewed version only after approval.",
             "Many internal apps need persistence. Sites supports two storage primitives:",
             "Keep structured metadata in D1 and larger file objects in R2. A read-only resource page or small static site may not need either one.",
@@ -627,7 +627,7 @@
       "url": "https://learn.chatgpt.com/use-cases/daily-work-brief",
       "canonicalUrl": "https://learn.chatgpt.com/use-cases/daily-work-brief",
       "imageUrl": "https://learn.chatgpt.com/codex/use-cases/daily-work-brief.webp",
-      "summary": "Set up ChatGPT Work as a chief of staff that checks your connected messages, email, calendar, documents, and project trackers every hour, keeps track of what changes, and prepares concise updates and draft replies. On desktop, ask it to create or coordinate a separate task for a specific project.",
+      "summary": "Set up ChatGPT as a chief of staff that checks your connected messages, email, calendar, documents, and project trackers every hour, keeps track of what changes, and prepares concise updates and draft replies. On desktop, ask it to create or coordinate a separate task for a specific project.",
       "difficulty": "Easy",
       "time": "Long-running",
       "bestFor": [
@@ -639,7 +639,7 @@
         {
           "title": "What to expect",
           "paragraphs": [
-            "Give ChatGPT Work ongoing responsibility for staying on top of your work. In one thread, it can check the work tools you’ve connected every hour, bring together your priorities, prepare you for meetings, and flag messages, decisions, or commitments that need your attention. In the desktop app, it can also help you start or coordinate a separate task for a project when you ask.",
+            "Ask ChatGPT to prepare a recurring brief. In one thread, it can check the work tools you’ve connected every hour, bring together your priorities, prepare you for meetings, and flag messages, decisions, or commitments that need your attention. In the desktop app, it can also help you start or coordinate a separate task for a project when you ask.",
             "Use the sources that apply to your work, such as Slack or Teams, Gmail or Outlook, your calendar, documents, and project trackers. ChatGPT should tell you if it can’t access a source rather than guess what’s in it.",
             "Choose the surface that fits how you want your chief of staff to work:",
             "Here’s what an initial check and follow-up can look like:",
@@ -688,7 +688,7 @@
       "url": "https://learn.chatgpt.com/use-cases/feedback-synthesis",
       "canonicalUrl": "https://learn.chatgpt.com/use-cases/feedback-synthesis",
       "imageUrl": "https://learn.chatgpt.com/codex/use-cases/feedback-synthesis.webp",
-      "summary": "Give ChatGPT Work feedback from Slack, surveys, issue trackers, support, or research notes. It can group repeated problems into a reviewable Sheet or Doc with evidence, design implications, open questions, and clear follow-ups.",
+      "summary": "Give ChatGPT feedback from Slack, surveys, issue trackers, support, or research notes. It can group repeated problems into a reviewable Sheet or Doc with evidence, design implications, open questions, and clear follow-ups.",
       "difficulty": "Easy",
       "time": "30m",
       "bestFor": [
@@ -700,20 +700,20 @@
         {
           "title": "Before you start",
           "paragraphs": [
-            "Product feedback might live in Slack, survey exports, issue trackers, support records, or research notes. Give ChatGPT Work the sources, product area, and date range to review. It can group repeated problems into a Sheet or Doc the team can check before deciding what to do next.",
-            "Start this workflow in Work on the web or desktop with connected apps and cloud files. Attach a local export first, or use the desktop app, when the source lives on your computer.",
+            "Product feedback might live in Slack, survey exports, issue trackers, support records, or research notes. Give ChatGPT the sources, product area, and date range to review. It can group repeated problems into a Sheet or Doc the team can check before deciding what to do next.",
+            "Start a ChatGPT chat on the web or desktop. Choose the connected apps and files with the feedback you want to analyze. Attach a local export first, or use the desktop app, when the source lives on your computer.",
             "Here is an example using a survey export, support records, a feedback thread, and research notes for a request-review queue. The first pass groups the repeated problems; the follow-up splits a broad theme into two clearer decisions.",
             "The first pass found three repeated problems across a survey, support records, a feedback thread, and research notes:",
             "After a follow-up to separate the last theme, the table distinguishes search and filters resetting on return from blocked and unreviewed work being hard to isolate . The table keeps the affected users, evidence IDs, confidence, design implications, open questions, and follow-ups with each theme. The counts are repeated mentions in a small sample, not product-wide incidence rates.",
             "Use the starter prompt on this page for the first pass, then refine any theme that is too broad, missing evidence, or mixing separate problems.",
-            "Once the summary exists, ask Work to split a broad theme, add missing evidence, draft a Slack update, or turn a reviewed theme into an issue draft. Name the audience and decision so the next step is clear.",
-            "For a Slack channel or issue queue that keeps getting new reports, ask Work to check it on a schedule . Keep the same review boundaries so new feedback does not become an unapproved post, issue, or assignment."
+            "Once the summary exists, ask ChatGPT to split a broad theme, add missing evidence, draft a Slack update, or turn a reviewed theme into an issue draft. Name the audience and decision so the next step is clear.",
+            "For a Slack channel or issue queue that keeps getting new reports, ask ChatGPT to check it on a schedule . Keep the same review boundaries so new feedback does not become an unapproved post, issue, or assignment."
           ],
           "items": [
             "Conflicts are hidden in the queue: eight mentions across four sources. Show conflict status in the list and distinguish Ready from Needs attention .",
             "Bulk approval can include blocked requests: four mentions across four sources. Skip blocked requests by default or warn before approval.",
             "Reviewers lose their place and can’t isolate work: ten mentions across four sources. Preserve search and filters and offer a Needs attention view.",
-            "Give Work the feedback sources, product area, and time period to review.",
+            "Give ChatGPT the feedback sources, product area, and time period to review.",
             "Ask it to group repeated feedback into themes and keep supporting links or IDs with each theme.",
             "Create a Google Sheet or Doc with affected users, confidence, open questions, and the decision or follow-up needed.",
             "Review the summary before turning any theme into a Slack update or issue draft."
@@ -1096,7 +1096,7 @@
       "url": "https://learn.chatgpt.com/use-cases/track-bills-subscriptions-and-spending",
       "canonicalUrl": "https://learn.chatgpt.com/use-cases/track-bills-subscriptions-and-spending",
       "imageUrl": "https://learn.chatgpt.com/codex/use-cases/track-bills-subscriptions-and-spending.webp",
-      "summary": "Connect your financial accounts or email to ChatGPT Work to review your spending, track subscriptions, and get notified when something needs attention.",
+      "summary": "Connect your financial accounts or email to ChatGPT to review spending, track subscriptions, and get notified when something needs attention.",
       "difficulty": "Easy",
       "time": "5m",
       "bestFor": [
@@ -1117,7 +1117,7 @@
             "In the last 30 days, spending totaled $4,280, savings increased by $820, and combined cash and investment balances grew by $930. Dining increased compared with the previous month. An unfamiliar $42 charge and a possible duplicate subscription renewal need review.",
             "As a follow-up, ask for daily alerts when something needs attention and a short report every two weeks. Connected financial accounts are read-only.",
             "In ChatGPT, open Settings > Plugins , choose Gmail or Outlook Email , and connect the account where you receive bills and receipts. Available email apps depend on your plan, region, and workspace.",
-            "Try this prompt in ChatGPT Work to find monthly and annual subscriptions without connecting a bank account.",
+            "Use this prompt in ChatGPT to find monthly and annual subscriptions in your email without connecting a bank account.",
             "Email can miss charges, and a renewal notice doesn’t prove a payment went through. Check your bank or card statement to confirm a charge and the provider’s billing page to confirm whether a subscription is still active.",
             "Set up daily monitoring",
             "Find subscriptions you forgot about",
@@ -1447,7 +1447,7 @@
       "url": "https://learn.chatgpt.com/use-cases/manage-supply-chain-risk-in-cicd",
       "canonicalUrl": "https://learn.chatgpt.com/use-cases/manage-supply-chain-risk-in-cicd",
       "imageUrl": "https://learn.chatgpt.com/codex/use-cases/manage-supply-chain-risk-in-cicd.webp",
-      "summary": "Assess how third-party dependencies affect your application’s security with Codex Security CLI. Triage and validate Dependabot alerts, and run security scans when packages are introduced or updated.",
+      "summary": "Assess how third-party dependencies affect your application’s security with Codex Security CLI. Triage Dependabot alerts and scan pull requests for npm dependency changes.",
       "difficulty": "Intermediate",
       "time": "Long-running",
       "bestFor": [
@@ -1465,7 +1465,8 @@
             "",
             "Codex will triage each of the Dependabot alerts and subsequently present a ledger of each presented risk with a reason why the alert was validated or not.",
             "",
-            "It is also possible to run security scans against the latest version of a dependency when the version is changed."
+            "This workflow runs the Codex Security CLI directly when a pull request changes package.json or package-lock.json in an npm project.",
+            "If you use the Codex Security GitHub Action , check both scan-status and policy-status to distinguish a completed scan with findings from a scan that couldn’t finish."
           ],
           "items": [],
           "codeBlocks": [
